@@ -1,0 +1,23 @@
+# Environnement Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Données (PDF sources et fichiers générés)
+data/raw/
+data/processed/
+
+# Base vectorielle locale
+chroma_db/
+
+# Éditeur et système
+.vscode/
+.DS_Store
+Thumbs.db
