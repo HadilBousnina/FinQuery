@@ -36,9 +36,7 @@ FinQuery follows a modular Retrieval-Augmented Generation architecture composed 
 3. Context-grounded answer generation
 4. User interaction through Streamlit
 
-\<p align="center">
-&#x20; \<img src="assets/architecture.png" alt="FinQuery System Architecture" width="100%">
-\</p>
+![FinQuery System Architecture](assets/architecture.png)
 
 ## RAG Pipeline
 
