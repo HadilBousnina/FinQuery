@@ -1,23 +1,32 @@
-# Environnement Python
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
 venv/
 .venv/
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
 
-# Secrets
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Données (PDF sources et fichiers générés)
-data/raw/
+# Processed data and vector database
 data/processed/
+*.pkl
+*.sqlite
+*.db
 
-# Base vectorielle locale
-chroma_db/
+# Original documents (keep the folder structure)
+data/raw/**/*.pdf
 
-# Éditeur et système
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
 .vscode/
+.idea/
+
+# OS
 .DS_Store
 Thumbs.db
